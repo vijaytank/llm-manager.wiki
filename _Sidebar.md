@@ -13,6 +13,10 @@
 
 ---
 
+[Fun facts](fun-facts)
+
+---
+
 ### [How to contribute](how-to-contribute)
   - [Development workflow](how-to-contribute--development-workflow)
   - [Testing](how-to-contribute--testing)
@@ -23,8 +27,8 @@
 ---
 
 ### [Applications](applications)
-  - [PowerShell CLI](applications--powershell-cli)
   - [Tauri Desktop App](applications--tauri-desktop-app)
+  - [PowerShell CLI](applications--powershell-cli)
   - [Context Manager Proxy](applications--context-manager-proxy)
 
 ---
@@ -48,7 +52,15 @@
 
 ---
 
-[Primitives](primitives)
+[Deployment](deployment)
+
+---
+
+[Security](security)
+
+---
+
+[Background](background)
 
 ---
 
@@ -56,7 +68,3 @@
   - [Configuration reference](reference--configuration)
   - [Data models](reference--data-models)
   - [Dependencies](reference--dependencies)
-
----
-
-[Maintainers](maintainers)
